@@ -1,7 +1,9 @@
 import "./App.css";
+import { Route, Routes } from "react-router-dom";
+import Body from "./components/Body";
 
 function App() {
-  return <div className="text-3xl font-bold text-fuchsia-800">project 2</div>;
+  return <Body />;
 }
 
 export default App;
