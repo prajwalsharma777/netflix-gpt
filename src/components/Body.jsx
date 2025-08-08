@@ -8,7 +8,7 @@ const Body = () => {
     <div>
       <Routes>
         <Route path="/" element={<Login />}></Route>
-        <Route path="/Browse" element={<Browse />}></Route>
+        <Route path="/browse" element={<Browse />}></Route>
       </Routes>
     </div>
   );
