@@ -77,7 +77,6 @@ const Login = () => {
         .then((userCredential) => {
           // Signed in
           const user = userCredential.user;
-          console.log("Got user with deatils", user);
         })
         .catch((error) => {
           const errorCode = error.code;
