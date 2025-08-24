@@ -52,7 +52,7 @@ const Header = ({ showSignOut }) => {
 
   return (
     <div className="absolute w-full flex items-center justify-between">
-      <img src={logo_URL} alt="logo" className="w-60 mx-6 -mt-17 " />
+      <img src="logo1.png" alt="logo" className="w-60 mx-6 -mt-17 " />
       {showSignOut && (
         <div className="z-10 flex gap-4 mx-6 -mt-17">
           <button
